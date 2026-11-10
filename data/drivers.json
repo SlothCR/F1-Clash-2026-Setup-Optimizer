@@ -10179,12 +10179,12 @@
   "name": "Gasly",
   "rarity": "Paddock Pick Turbo",
   "level": 2,
-  "overtaking": 0.0,
-  "defending": 0.0,
-  "qualifying": 0.0,
-  "raceStart": 0.0,
-  "tyre": 0.0,
-  "total": 0.0,
+  "overtaking": 70.0,
+  "defending": 78.0,
+  "qualifying": 74.0,
+  "raceStart": 86.0,
+  "tyre": 82.0,
+  "total": 390.0,
   "series": 12
  },
  {
