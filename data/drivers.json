@@ -5528,7 +5528,7 @@
   "qualifying": 79.0,
   "raceStart": 70.0,
   "tyre": 73.0,
-  "total": 365.0,
+  "total": 0.0,
   "series": 12
  },
  {
@@ -5540,7 +5540,7 @@
   "qualifying": 83.0,
   "raceStart": 74.0,
   "tyre": 77.0,
-  "total": 385.0,
+  "total": 0.0,
   "series": 12
  },
  {
@@ -5552,7 +5552,7 @@
   "qualifying": 88.0,
   "raceStart": 79.0,
   "tyre": 82.0,
-  "total": 410.0,
+  "total": 0.0,
   "series": 12
  },
  {
@@ -5780,7 +5780,7 @@
   "qualifying": 74.0,
   "raceStart": 71.0,
   "tyre": 77.0,
-  "total": 370.0,
+  "total": 0.0,
   "series": 12
  },
  {
@@ -5792,7 +5792,7 @@
   "qualifying": 78.0,
   "raceStart": 75.0,
   "tyre": 81.0,
-  "total": 390.0,
+  "total": 0.0,
   "series": 12
  },
  {
@@ -5852,7 +5852,7 @@
   "qualifying": 101.0,
   "raceStart": 98.0,
   "tyre": 104.0,
-  "total": 505.0,
+  "total": 0.0,
   "series": 12
  },
  {
@@ -6620,18 +6620,18 @@
   "qualifying": 72.0,
   "raceStart": 69.0,
   "tyre": 81.0,
-  "total": 375.0,
+  "total": 0.0,
   "series": 12
  },
  {
   "name": "Schumacher",
   "rarity": "Legendary",
   "level": 2,
-  "overtaking": 0.0,
-  "defending": 0.0,
-  "qualifying": 0.0,
-  "raceStart": 0.0,
-  "tyre": 0.0,
+  "overtaking": 80.0,
+  "defending": 83.0,
+  "qualifying": 77.0,
+  "raceStart": 74.0,
+  "tyre": 86.0,
   "total": 0.0,
   "series": 12
  },
@@ -6692,7 +6692,7 @@
   "qualifying": 100.0,
   "raceStart": 97.0,
   "tyre": 109.0,
-  "total": 515.0,
+  "total": 0.0,
   "series": 12
  },
  {
@@ -6704,7 +6704,7 @@
   "qualifying": 75.0,
   "raceStart": 75.0,
   "tyre": 75.0,
-  "total": 375.0,
+  "total": 0.0,
   "series": 12
  },
  {
@@ -6716,7 +6716,7 @@
   "qualifying": 80.0,
   "raceStart": 80.0,
   "tyre": 80.0,
-  "total": 400.0,
+  "total": 0.0,
   "series": 12
  },
  {
@@ -10095,12 +10095,12 @@
   "name": "Lindblad",
   "rarity": "Paddock Pick Turbo",
   "level": 2,
-  "overtaking": 0.0,
-  "defending": 0.0,
-  "qualifying": 0.0,
-  "raceStart": 0.0,
-  "tyre": 0.0,
-  "total": 0.0,
+  "overtaking": 61.0,
+  "defending": 69.0,
+  "qualifying": 77.0,
+  "raceStart": 73.0,
+  "tyre": 65.0,
+  "total": 345.0,
   "series": 12
  },
  {
@@ -11439,12 +11439,12 @@
   "name": "Russell",
   "rarity": "Signature Collection",
   "level": 2,
-  "overtaking": 0.0,
-  "defending": 0.0,
-  "qualifying": 0.0,
-  "raceStart": 0.0,
-  "tyre": 0.0,
-  "total": 0.0,
+  "overtaking": 89.0,
+  "defending": 104.0,
+  "qualifying": 96.0,
+  "raceStart": 86.0,
+  "tyre": 87.0,
+  "total": 462.0,
   "series": 12
  },
  {
