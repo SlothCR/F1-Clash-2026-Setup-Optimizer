@@ -11271,12 +11271,12 @@
   "name": "Albon",
   "rarity": "Signature Collection",
   "level": 2,
-  "overtaking": 0.0,
-  "defending": 0.0,
-  "qualifying": 0.0,
-  "raceStart": 0.0,
-  "tyre": 0.0,
-  "total": 0.0,
+  "overtaking": 81.0,
+  "defending": 74.0,
+  "qualifying": 64.0,
+  "raceStart": 66.0,
+  "tyre": 67.0,
+  "total": 351.0,
   "series": 9
  },
  {
